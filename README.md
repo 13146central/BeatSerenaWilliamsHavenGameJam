@@ -1,30 +1,54 @@
-# BeatSerenaWilliamsHavenGameJam
-Haven game jam game
-- By Jared, Jake, Ujwal
-Beat Serena Williams
+Courtside Casino
 
-A web-based browser tennis game with a blackjack, coin toss, and audio.
+Haven Game Jam Project
 
-Features
+Developed by: Jared, Jake, and Ujwal
 
-Tennis Gameplay: Court mechanics, racket physics, and an opponent (serena.png).
-Coin Toss: Pre-match coin flip (coin-heads.png / coin-tails.png) to decide who serves first.
-Mini-Games: Extra casino-style mini-games (casino.js).
-Audio: Background music (music.m4a) and sound effects (audio.js).
+Beat Serena Williams is a browser-based 2D tennis arcade game that combines fast-paced tennis gameplay with casino-inspired mini-games. Compete against Serena Williams, test your luck, and experience a retro-style game featuring custom-made sprites, a tennis court, and sound effects.
 
-Files
+ Features
 
-index.html - Main webpage layout
-styles.css - Visual styling
-main.js - Main initialization script
-tennis.js - Tennis gameplay and physics
-casino.js - Mini-game logic
-audio.js - Audio and sound controller
-design.md - Project design notes
-*.png & music.m4a - Game graphics and audio assets
+Tennis Gameplay: Play against an AI-controlled tennis player (Serena) with custom court mechanics, racket physics, and ball movement.
+
+Coin Toss: Flip a coin before the match to determine who serves first.
+
+Blackjack: Test your luck with an integrated blackjack mini-game.
+
+Custom Graphics: Original sprites, a custom-designed tennis court, and retro-inspired visuals.
+
+Audio: Background music and sound effects to enhance the gameplay experience.
+
+ Project Structure
+
+index.html – Main webpage layout
+
+styles.css – Game styling and visual presentation
+
+main.js – Main game initialization
+
+tennis.js – Tennis gameplay mechanics and physics
+
+casino.js – Blackjack and mini-game logic
+
+audio.js – Background music and sound effects controller
+
+design.md – Project design notes
+
+*.png – Game graphics and visual assets
+
+music.m4a – Background music
 
 How to Run
 
-Download or clone this repository.
-Open the Tennis 2 folder.
-Double-click index.html to play the game in your web browser.
+Clone or download this repository.
+
+Navigate to the Tennis 2 folder.
+
+Open index.html in your web browser.
+
+Enjoy the game!
+
+No additional installation or dependencies are required.
+
+Created for the Haven Game Jam.
+
